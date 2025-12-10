@@ -1,0 +1,16 @@
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\bin\Debug\net8.0-windows\SmartFactoryInspection.exe
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\bin\Debug\net8.0-windows\SmartFactoryInspection.deps.json
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\bin\Debug\net8.0-windows\SmartFactoryInspection.runtimeconfig.json
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\bin\Debug\net8.0-windows\SmartFactoryInspection.dll
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\bin\Debug\net8.0-windows\SmartFactoryInspection.pdb
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\obj\Debug\net8.0-windows\SmartFactoryInspection.MainForm.resources
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\obj\Debug\net8.0-windows\SmartFactoryInspection.csproj.GenerateResource.cache
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\obj\Debug\net8.0-windows\SmartFactoryInspection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\obj\Debug\net8.0-windows\SmartFactoryInspection.AssemblyInfoInputs.cache
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\obj\Debug\net8.0-windows\SmartFactoryInspection.AssemblyInfo.cs
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\obj\Debug\net8.0-windows\SmartFactoryInspection.csproj.CoreCompileInputs.cache
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\obj\Debug\net8.0-windows\SmartFactoryInspection.dll
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\obj\Debug\net8.0-windows\refint\SmartFactoryInspection.dll
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\obj\Debug\net8.0-windows\SmartFactoryInspection.pdb
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\obj\Debug\net8.0-windows\SmartFactoryInspection.genruntimeconfig.cache
+C:\Users\YI-L080\Desktop\실습\SmartFactoryInspection\obj\Debug\net8.0-windows\ref\SmartFactoryInspection.dll
